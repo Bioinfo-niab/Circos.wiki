@@ -1,0 +1,1 @@
+Put plot available for SNP data visualization
